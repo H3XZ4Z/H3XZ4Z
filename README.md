@@ -19,7 +19,7 @@
 
 <br clear="both">
 
-<h2 data-importer="text" align="center">👾 Hey, I'm Iv4nzx!<br><br>I'm a student of Administrative Computing from Mexico 🇲🇽, passionate about technology, software development and computer systems.<br><br>I enjoy exploring new technologies, experimenting with ideas and building projects that combine functionality, creativity and design.<br><br>🧪 Currently working on H3ZVA LAB, my personal space for developing experimental software, desktop applications, AI assistants and digital tools.<br><br>Interests-<br> 💻 Software Development<br>- 🤖 Artificial Intelligence<br>- ⚙️ Computer Systems & Hardware<br>- 🎨 UI/UX Design<br>- 🧬 Technology & Innovation<br><br>Learning, experimenting and building something new with every project.*</h2>
+<h2 data-importer="text" align="center">👾 Hey<br><br>I'm a student of Administrative Computing from Mexico 🇲🇽, passionate about technology, software development and computer systems.<br><br>I enjoy exploring new technologies, experimenting with ideas and building projects that combine functionality, creativity and design.<br><br>🧪 Currently working on H3ZVA LAB, my personal space for developing experimental software, desktop applications, AI assistants and digital tools.<br><br>Interests-<br> 💻 Software Development<br>- 🤖 Artificial Intelligence<br>- ⚙️ Computer Systems & Hardware<br>- 🎨 UI/UX Design<br>- 🧬 Technology & Innovation<br><br>Learning, experimenting and building something new with every project.*</h2>
 
 ###
 
