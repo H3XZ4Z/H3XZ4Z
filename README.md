@@ -35,12 +35,20 @@ un poco más simples.
 
 > Todavía está creciendo. La curiosidad es el motor y los proyectos son el mapa.
 
-## 🔧 Tecnologías y herramientas
+## 💻 Lenguajes
 
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+</div>
+
+## 🧰 Tecnologías y herramientas
+
+<div align="center">
+
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000)
@@ -65,6 +73,8 @@ UI/UX design          ·  Hardware                    ·  Innovation
 ![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=H3XZ4Z&show_icons=true&theme=tokyonight&hide_border=true&locale=es)
 
 ![Lenguajes principales](https://github-readme-stats.vercel.app/api/top-langs/?username=H3XZ4Z&layout=compact&theme=tokyonight&hide_border=true&locale=es)
+
+![Gráfica de actividad en GitHub](https://github-readme-activity-graph.vercel.app/graph?username=H3XZ4Z&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
